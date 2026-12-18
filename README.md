@@ -1,28 +1,28 @@
-# xinfeilan
+[![xinfeilan · Financial Machine Learning](./research.png)](https://landax-223.github.io/)
 
-I study **financial forecasting and machine learning**. My research asks how much annual reports reveal about future cash flows and when a forecast remains reliable as business conditions change.
+I study how language models use corporate disclosures to forecast operating cash flow and profit. My work focuses on two questions. What does management’s narrative add to the numbers? How well do forecasts hold up when business conditions change together?
 
-[Academic homepage](https://landax-223.github.io/) · [中文主页](https://landax-223.github.io/?lang=zh)
+**[Research homepage](https://landax-223.github.io/?lang=en)　·　[中文主页](https://landax-223.github.io/?lang=zh)　·　[Evaluation methods](https://landax-223.github.io/?lang=en#evaluation)**
 
-## Research
+## Research directions
 
-### [Language models for fundamental analysis](https://landax-223.github.io/?study=1#research)
+### [01　Language models for fundamental analysis](https://landax-223.github.io/?lang=en&study=1#research)
 
-Can management’s discussion of operations improve next year’s cash flow forecast? I compare large language models given financial figures alone with models that also read annual report passages. I test both against a simple benchmark that carries this year’s operating cash flow forward.
+I compare forecasts based on financial figures alone with forecasts that also use management’s discussion of operations. Replacing that discussion with a general passage from the same annual report helps isolate the value of operating details.
 
-### [Compositional generalization in financial forecasting](https://landax-223.github.io/?study=2#research)
+### [02　Compositional generalization in financial forecasting](https://landax-223.github.io/?lang=en&study=2#research)
 
-What happens when a company raises prices but customers take longer to pay? I study whether models can combine familiar operating changes in unfamiliar ways to forecast profit and cash flow. I also test how often prediction intervals cover actual outcomes across reporting regimes.
+I test how models handle combinations of changes they have only seen separately, such as rising prices and slower payments. I also study how to calibrate prediction intervals for cash flow and profit across financial reporting regimes.
 
 <details>
-<summary>中文简介与研究方向</summary>
+<summary><strong>中文研究简介</strong></summary>
 
-我研究如何从企业年报预测未来的经营现金流，以及当经营环境发生变化时，这些预测有多可靠。
+**[大语言模型与企业基本面预测](https://landax-223.github.io/?lang=zh&study=1#research)**
 
-**大语言模型与企业基本面预测**  
-我比较只读取财务数字和同时读取经营说明的模型，检验年报文字能否改善次年的经营现金流预测，并以沿用今年现金流的简单方法为基准。
+在财务数字相同的条件下，我比较模型只看数字、加读经营说明和加读一般性段落时的预测误差，检验管理层的经营说明对次年现金流预测的价值。
 
-**经营机制的组合泛化与预测区间校准**  
-如果企业提价的同时客户回款变慢，模型能否推断两种变化对营业利润和经营现金流的共同影响？我研究模型如何应对训练时未见的机制组合，并检验不同财报披露制度下预测区间的实际覆盖率。
+**[经营机制的组合泛化与区间校准](https://landax-223.github.io/?lang=zh&study=2#research)**
+
+我研究模型能否把分别学到的经营机制用于新的组合，例如提价与客户付款放缓同时发生的情况。我也关注不同财报披露制度下，营业利润与经营现金流预测区间的实际覆盖率。
 
 </details>
